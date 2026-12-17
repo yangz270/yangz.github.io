@@ -91,6 +91,7 @@
 
 - [分段测量记录表](attachments/02_分段测量记录.csv)
 - [底板接口与网络表](attachments/底板接口与网络表.xlsx)
+- [底板接口与网络表（CSV 版）](attachments/底板接口与网络表.csv)
 
 ## 参考资料
 
